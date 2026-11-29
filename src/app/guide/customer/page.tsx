@@ -3,6 +3,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { useApp } from '@/context/AppContext';
+import { GuideRoleTabs } from '@/components/guide/GuideRoleTabs';
 import {
   Search,
   Home,
@@ -26,6 +27,7 @@ export default function CustomerGuidePage() {
 
   return (
     <div className="space-y-8 pb-16 text-slate-800 text-sm sm:text-base leading-relaxed">
+      <GuideRoleTabs activeRole="customer" />
       {/* Title & Badge */}
       <div className="bg-gradient-to-r from-blue-900 via-indigo-950 to-slate-900 text-white rounded-3xl p-6 sm:p-10 shadow-xl border border-blue-800 print-avoid-break">
         <div className="flex items-center gap-2">

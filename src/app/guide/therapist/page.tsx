@@ -3,6 +3,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { useApp } from '@/context/AppContext';
+import { GuideRoleTabs } from '@/components/guide/GuideRoleTabs';
 import {
   Calendar,
   Clock,
@@ -29,6 +30,7 @@ export default function TherapistGuidePage() {
 
   return (
     <div className="space-y-8 pb-16 text-slate-800 text-sm sm:text-base leading-relaxed">
+      <GuideRoleTabs activeRole="therapist" />
       {/* Title & Badge */}
       <div className="bg-gradient-to-r from-emerald-900 via-teal-900 to-slate-900 text-white rounded-3xl p-6 sm:p-10 shadow-xl border border-emerald-800 print-avoid-break">
         <div className="flex items-center gap-2">

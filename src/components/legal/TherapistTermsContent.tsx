@@ -13,7 +13,7 @@ export const TherapistTermsContent: React.FC = () => {
       {/* 規約前文 */}
       <div className="bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-6 text-xs sm:text-sm text-slate-600 dark:text-slate-300 space-y-3">
         <p>
-          本施術者向け利用規約（以下「本規約」といいます。）は、Creative System Design（代表：大塚和宏、以下「当社」といいます。）が運営する「{brandName}」（以下「本プラットフォーム」といいます。）に登録し、利用者に対して施術・ケアサービスを提供する個人事業者または法人（以下「施術者」といいます。）と当社との間の権利義務関係を定めるものです。
+          本施術者向け利用規約（以下「本規約」といいます。）は、NEO FAMILY（代表：大塚和宏、以下「当社」といいます。）が運営する「{brandName}」（以下「本プラットフォーム」といいます。）に登録し、利用者に対して施術・ケアサービスを提供する個人事業者または法人（以下「施術者」といいます。）と当社との間の権利義務関係を定めるものです。
         </p>
         <p>
           施術者は、登録審査の申込および電子誓約書への署名をもって、本規約およびプライバシーポリシーのすべてに同意したものとみなします。
@@ -167,9 +167,9 @@ export const TherapistTermsContent: React.FC = () => {
 
       {/* 附則・事業者情報 */}
       <div className="pt-6 border-t border-slate-200 dark:border-slate-800 text-xs text-slate-500 dark:text-slate-400 space-y-1">
-        <p>制定日：2026年10月28日 ／ 改定日：2026年11月28日</p>
-        <p>運営事業者：Creative System Design（代表：大塚和宏）</p>
-        <p>所在地：広島県広島市中区大手町1-1-20 相生橋ビル7階 A号室</p>
+        <p>制定日：2026年10月28日 ／ 改定日：2026年11月10日</p>
+        <p>運営事業者：NEO FAMILY（代表：大塚和宏）</p>
+        <p>所在地：（調整中）</p>
         <p>連絡先：kotsuka@creativesd.net</p>
       </div>
     </div>
