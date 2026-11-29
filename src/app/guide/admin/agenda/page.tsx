@@ -19,7 +19,7 @@ export default function AgendaPage() {
               【事前相談・報告アジェンダ】「CareKuru」プロジェクト推進計画
             </h1>
             <p className="text-xs sm:text-sm text-slate-300 mt-1">
-              決定済み仕様の前提共有と、推進にあたり会長のご判断・ご助言を仰ぎたい相談事項（全10項目）
+              決定済み仕様・法務対応の前提共有と、推進にあたり会長のご判断・ご助言を仰ぎたい相談事項（全11項目）
             </p>
           </div>
           <div className="flex items-center gap-2 self-start sm:self-auto shrink-0">
@@ -93,8 +93,18 @@ export default function AgendaPage() {
                   5段階チェック体制
                 </td>
                 <td className="py-3 px-4 text-slate-600">
-                  ①審査料 ②誓約書 ③Stripe本人確認 ④資格証原本確認 ⑤損害保険証書。<br />
-                  <span className="text-[11px] text-slate-500">※資格証などの提出書類画像は目視確認後、即時自動破棄して安全運用。</span>
+                  ①審査手数料（5,000円） ②電子誓約書 ③Stripe本人確認 ④資格証確認 ⑤損害保険証書。<br />
+                  <span className="text-[11px] text-slate-500">※資格証・保険証票の原本は審査完了・差戻しと同時に即時自動削除し、最小限の承認テキストログのみ保持。</span>
+                </td>
+              </tr>
+              <tr className="hover:bg-slate-50/50">
+                <td className="py-3 px-4 font-bold text-slate-900 bg-slate-50/30 border-r border-slate-200">法務・業法対応</td>
+                <td className="py-3 px-4 font-semibold text-slate-900 border-r border-slate-200">
+                  弁護士指摘事項の反映済
+                  <span className="block text-[11px] text-emerald-600 font-normal mt-0.5">※規約分離・資格区分・広告規制</span>
+                </td>
+                <td className="py-3 px-4 text-slate-600">
+                  利用規約の「利用者向け／施術者向け」分離、仲介者免責5要件、中抜き禁止期間（1年）と合理的違約金、国家資格と民間資格の明確区分・提供カテゴリ制御、医療類似表現の是正を実装済。
                 </td>
               </tr>
             </tbody>
@@ -107,10 +117,10 @@ export default function AgendaPage() {
         <div className="bg-amber-50/80 px-4 py-3 border-b border-amber-200 flex items-center justify-between">
           <div className="flex items-center gap-2">
             <span className="w-6 h-6 rounded-md bg-amber-600 text-white flex items-center justify-center text-xs font-bold">2</span>
-            <h2 className="text-sm sm:text-base font-bold text-slate-900">会長への相談・決裁事項（全10項目）</h2>
+            <h2 className="text-sm sm:text-base font-bold text-slate-900">会長への相談・決裁事項（全11項目）</h2>
           </div>
           <span className="text-xs font-bold text-amber-800 bg-amber-100/80 px-2.5 py-0.5 rounded-full border border-amber-300">
-            役員決裁対象 全10項目
+            役員決裁対象 全11項目
           </span>
         </div>
 
@@ -312,6 +322,27 @@ export default function AgendaPage() {
                 <td className="py-3 px-4 bg-amber-50/30 text-amber-950 leading-relaxed">
                   <div className="font-bold text-slate-900">
                     本番稼働前に万全を期すため、<span className="underline decoration-amber-500 font-black">「AI事業部」に依頼してシステム全体の構造チェック・セキュリティ技術レビュー</span>を行っていただくことは可能でしょうか？
+                  </div>
+                </td>
+              </tr>
+
+              {/* ⑪ 運営事業者名義・所在地（拠点住所） */}
+              <tr className="hover:bg-slate-50/50 bg-amber-50/10">
+                <td className="py-3 px-3 text-center font-bold text-rose-700 border-r border-slate-200">11</td>
+                <td className="py-3 px-4 font-bold text-slate-900 border-r border-slate-200">
+                  <div>運営事業者・所在地</div>
+                  <span className="text-[11px] font-normal text-rose-600 font-bold">法務・特商法表記</span>
+                </td>
+                <td className="py-3 px-4 border-r border-slate-200 leading-relaxed text-slate-600">
+                  弁護士からの助言を踏まえた利用規約・プライバシーポリシーにおいて、現在は仮で<strong className="text-slate-900">「NEO FAMILY（代表：飯田正己）／所在地：空欄（調整中）」</strong>として設定済。<br />
+                  本番公開および特商法表記にあたり正式な主体・住所の確定が必要。
+                </td>
+                <td className="py-3 px-4 bg-amber-50/30 text-amber-950 leading-relaxed">
+                  <div className="font-bold text-slate-900">
+                    1) 本サービスの正式な<span className="underline decoration-amber-500 font-black">運営事業者（法人名義・代表者名）は誰（どの法人）</span>にすべきでしょうか？
+                  </div>
+                  <div className="font-bold text-slate-900 mt-1.5">
+                    2) 利用規約・特商法・個人情報保護相談窓口に記載する<span className="underline decoration-amber-500 font-black">正式な所在地（住所）はどこに置くべきでしょうか？</span>
                   </div>
                 </td>
               </tr>
