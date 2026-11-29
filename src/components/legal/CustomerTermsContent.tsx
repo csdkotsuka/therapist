@@ -12,7 +12,7 @@ export const CustomerTermsContent: React.FC = () => {
       {/* 規約前文 */}
       <div className="bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-6 text-xs sm:text-sm text-slate-600 dark:text-slate-300 space-y-3">
         <p>
-          本利用者向け利用規約（以下「本規約」といいます。）は、NEO FAMILY（代表：大塚和宏、以下「当社」といいます。）が運営する「{brandName}」（以下「本プラットフォーム」といいます。）を利用するお客様（以下「利用者」といいます。）と当社との間の権利義務関係を定めるものです。
+          本利用者向け利用規約（以下「本規約」といいます。）は、NEO FAMILY（代表：飯田正己、以下「当社」といいます。）が運営する「{brandName}」（以下「本プラットフォーム」といいます。）を利用するお客様（以下「利用者」といいます。）と当社との間の権利義務関係を定めるものです。
         </p>
         <p>
           本プラットフォームの利用（LINE公式アカウントの友だち追加、会員登録、検索、予約申込、決済等を含みます。）を行う利用者は、本規約およびプライバシーポリシーの全文に同意した上でご利用ください。なお、施術者として登録・活動する方に対しては、別途「施術者向け利用規約」が適用されます。
@@ -186,7 +186,7 @@ export const CustomerTermsContent: React.FC = () => {
       {/* 附則・事業者情報 */}
       <div className="pt-6 border-t border-slate-200 dark:border-slate-800 text-xs text-slate-500 dark:text-slate-400 space-y-1">
         <p>制定日：2026年10月28日 ／ 改定日：2026年11月10日</p>
-        <p>運営事業者：NEO FAMILY（代表：大塚和宏）</p>
+        <p>運営事業者：NEO FAMILY（代表：飯田正己）</p>
         <p>所在地：（調整中）</p>
         <p>連絡先：kotsuka@creativesd.net</p>
       </div>

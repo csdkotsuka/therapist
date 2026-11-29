@@ -13,7 +13,7 @@ export const PrivacyContent: React.FC = () => {
       {/* ポリシー前文 */}
       <div className="bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-6 text-xs sm:text-sm text-slate-600 dark:text-slate-300 space-y-3">
         <p>
-          NEO FAMILY（代表：大塚和宏、以下「当社」といいます。）は、当社が運営する「{brandName}」（以下「本サービス」といいます。）をご利用になるお客様および登録施術者（以下総称して「ユーザー」といいます。）のプライバシーを尊重し、個人情報の保護に関する法律（以下「個人情報保護法」といいます。）および関連法令を遵守して、個人情報を適正に取り扱います。
+          NEO FAMILY（代表：飯田正己、以下「当社」といいます。）は、当社が運営する「{brandName}」（以下「本サービス」といいます。）をご利用になるお客様および登録施術者（以下総称して「ユーザー」といいます。）のプライバシーを尊重し、個人情報の保護に関する法律（以下「個人情報保護法」といいます。）および関連法令を遵守して、個人情報を適正に取り扱います。
         </p>
         <p>
           本プライバシーポリシー（以下「本ポリシー」といいます。）は、ウェブサイト、スマートフォン向けウェブアプリ、およびLINE公式アカウント（Messaging API・LINEログイン等の連携機能を含む）における個人情報の収集、利用、管理、および保護の方針を定めたものです。
@@ -189,7 +189,7 @@ export const PrivacyContent: React.FC = () => {
           <p>個人情報の取扱いに関するご相談、開示等の請求、苦情のお申し立ては、下記窓口までお問い合わせください。</p>
           <div className="bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800 rounded-xl p-4 text-xs space-y-1">
             <p className="font-bold text-slate-900 dark:text-white">{brandName} 個人情報保護相談窓口（NEO FAMILY）</p>
-            <p className="text-slate-600 dark:text-slate-400">代表者：大塚和宏</p>
+            <p className="text-slate-600 dark:text-slate-400">代表者：飯田正己</p>
             <p className="text-slate-600 dark:text-slate-400">メールアドレス：kotsuka@creativesd.net</p>
             <p className="text-slate-600 dark:text-slate-400">受付時間：平日 10:00〜18:00（土日祝・年末年始を除く）</p>
           </div>
@@ -199,7 +199,7 @@ export const PrivacyContent: React.FC = () => {
       {/* 附則 */}
       <div className="pt-6 border-t border-slate-200 dark:border-slate-800 text-xs text-slate-500 dark:text-slate-400 space-y-1">
         <p>制定日：2026年10月28日 ／ 改定日：2026年11月10日</p>
-        <p>運営事業者：NEO FAMILY（代表：大塚和宏）</p>
+        <p>運営事業者：NEO FAMILY（代表：飯田正己）</p>
       </div>
     </div>
   );
