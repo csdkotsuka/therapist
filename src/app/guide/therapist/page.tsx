@@ -45,20 +45,6 @@ export default function TherapistGuidePage() {
         <p className="text-sm sm:text-base text-emerald-100 mt-3 max-w-3xl leading-relaxed">
           {currentBrand.name} の提携セラピスト・医療専門職として、新規登録審査から予約受付、出張GPS送信、施術完了、そしてStripe報酬受取までの全実務フローを網羅した公式ガイドです。
         </p>
-
-        {/* 顧客向けページへ行くだけのリンク */}
-        <div className="mt-6 pt-6 border-t border-emerald-800/80 flex flex-wrap items-center justify-between gap-4">
-          <div className="text-xs sm:text-sm text-emerald-200">
-            顧客がどのような画面で検索し予約しているかを確認できます：
-          </div>
-          <Link
-            href="/guide/customer"
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs sm:text-sm font-bold transition shadow-md"
-          >
-            <span>顧客向けご利用ガイドを確認する</span>
-            <ArrowRight className="w-4 h-4" />
-          </Link>
-        </div>
       </div>
 
       {/* Main Steps Grid */}
